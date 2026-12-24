@@ -1,6 +1,5 @@
 import React, { useState } from "react";
 import { Routes, Route } from "react-router-dom";
-import logo from "./assets/STC_logo.png";
 import FinancialSearch from "./components/FinancialSearch";
 import "./App.css";
 import Output from "./components/Output";
@@ -12,7 +11,6 @@ function App() {
 
   return (
     <div className="main-content">
-      <img src={logo} alt="" />
       <Routes>
         <Route
           path="/"
